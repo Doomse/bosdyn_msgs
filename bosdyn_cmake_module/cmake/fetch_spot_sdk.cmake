@@ -10,5 +10,5 @@ macro(fetch_spot_sdk target)
     ${target}
     GIT_REPOSITORY https://github.com/boston-dynamics/spot-sdk.git
     GIT_TAG v${version})
-  FetchContent_Populate(${target})
+  FetchContent_MakeAvailable(${target})
 endmacro()
