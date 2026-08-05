@@ -26,7 +26,16 @@ proto2ros_vendor_package(${PROJECT_NAME}
   PROTOS ${${PROJECT_NAME}_PROTOS}
   IMPORT_DIRS ${${PROJECT_NAME}_PROTO_DIR}
   CONFIG_OVERLAYS config/overlay.yaml
-  CPP_DEPENDENCIES bosdyn::bosdyn_api
+  CPP_DEPENDENCIES 
+    bosdyn::bosdyn_api
+    bosdyn_api_msgs::bosdyn_api_msgs_conversions
+    bosdyn_graph_nav_api_msgs::bosdyn_graph_nav_api_msgs_conversions
+    bosdyn_spot_api_msgs::bosdyn_spot_api_msgs_conversions
+    bosdyn_spot_cam_api_msgs::bosdyn_spot_cam_api_msgs_conversions
+    ${bosdyn_api_msgs_TARGETS}
+    ${bosdyn_graph_nav_api_msgs_TARGETS}
+    ${bosdyn_spot_api_msgs_TARGETS}
+    ${bosdyn_spot_cam_api_msgs_TARGETS}
   ROS_DEPENDENCIES
     bosdyn_api_msgs
     bosdyn_graph_nav_api_msgs
