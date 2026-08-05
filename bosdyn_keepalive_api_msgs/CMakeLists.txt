@@ -26,10 +26,10 @@ proto2ros_vendor_package(${PROJECT_NAME}
   CONFIG_OVERLAYS config/overlay.yaml
   CPP_DEPENDENCIES 
     bosdyn::bosdyn_api
+    bosdyn_api_msgs::bosdyn_api_msgs
     bosdyn_api_msgs::bosdyn_api_msgs_conversions
+    bosdyn_auto_return_api_msgs::bosdyn_auto_return_api_msgs
     bosdyn_auto_return_api_msgs::bosdyn_auto_return_api_msgs_conversions
-    ${bosdyn_api_msgs_TARGETS}
-    ${bosdyn_auto_return_api_msgs_TARGETS}
   ROS_DEPENDENCIES bosdyn_api_msgs bosdyn_auto_return_api_msgs
 )
 
